@@ -13,3 +13,13 @@ CODE_ORGANIZATION: code-sena
 </p>
 <h2 align="center">ADSO-3413974</h2>
 
+## 📌 Perfil
+- *Nombre:* Nicolas Esteban Aldana Doria
+- *GitHub:* [@darkid8](https://github.com/darkid8)
+- *Email:* [dark89niko@gmail.com](mailto:dark89niko@gmail.com)
+- *Organización institucional:* [code-sena](https://github.com/code-sena)
+
+---
+
+## 🚀 Repositorio institucional
+Este repositorio está asociado a la organización *code-sena*.`
